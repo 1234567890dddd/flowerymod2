@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All rights reserved"
+
+[[mods]]
+modId="flowerymod"
+version="${file.jarVersion}"
+displayName="Flowery Mod"
+description='''
+Играй за Флаури: ешь цветы, делай рывки, открывай способности квестами и стань Омега Флаури.
+'''
+
+[[dependencies.flowerymod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.flowerymod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
